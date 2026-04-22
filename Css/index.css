@@ -1,0 +1,575 @@
+
+nav{
+    background-color: #333;
+    position: fixed;
+    z-index: 11111;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding-block:10px ;
+    
+}
+nav .container{
+    
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+    width: 80%;
+    align-items: center;
+}
+nav .container .logo{
+    width: 5%;
+}
+nav .container .logo img{
+    width: 100%;
+}
+nav .container .links .bt-list{
+    display: none;
+}
+nav .container .links ul{
+    display: flex;
+
+}
+nav .container .links ul li{
+    position: relative;
+}
+nav .container .links ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition-duration: .5s ;
+}
+
+nav .container .links ul li::before {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: -5px;
+    height: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 00px;
+    background-color: var(--min-color);
+    transition-duration:.5s ;
+}
+nav .container .links ul li:first-child::before {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: -5px;
+    height: 3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    background-color: var(--min-color);
+    transition-duration:.5s ;
+}
+/* nav .container .links ul li.active li::before {
+width: 100%;
+} */
+nav .container .links ul li:hover::before{
+    width: 100%;
+}
+
+nav .container .links ul li:hover a,
+nav .container .links ul li.active a{
+
+    color: var(--min-color);
+}
+nav .container .links ul li:not(:last-child){
+    margin-right: 15px;
+}
+header{
+    background-color: #09c;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-image: url("./../images/slider-01.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+header::before{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,.5);
+    position: absolute;
+}
+
+header .content{
+
+    position: relative;
+    color: #fff;
+
+}
+ header .content p::after{
+    content: "";
+    animation-name: animate_2;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+ }
+header .content h4{
+    font-size:clamp(2rem,3vw,2rem);
+
+}
+header .content h1{
+    font-size: clamp(2rem,6vw,5rem);
+    margin-block: 20px;
+    color: var(--min-color);
+}
+header .content p{
+    font-size: clamp(.8rem,2vw,1.5rem);
+}
+
+header a.shape{
+      display: block;
+      width: 30px;
+      height: 60px;
+      border: 3px solid var(--min-color);
+      border-radius: 15px;
+      position: absolute;
+      left: 50%;
+      bottom: 10%;
+      transform: translateX(-50%);
+}
+
+header a.shape::before{
+    content: "";
+    display: block;
+    width: 10px;
+    height: 10px;
+    background-color: var(--min-color);
+    border-radius: 100%;
+    position: absolute;
+    top: -10%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    overflow:hidden;
+    animation-name: animate_1;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+.content2{
+    width: 90%;
+    margin: auto;
+}
+
+body{
+    background-color:#151515;
+}
+#About .content2{
+    background-color: #333;
+    display: flex;
+}
+
+#About .content2 .pimg2{
+    
+    width: 50%;
+}
+#About .content2 .pwriter{
+    color: #fff;
+    width: 50%;
+}
+#About .content2 .pwriter > *:not(:last-child) {
+    margin-bottom: 20px;
+
+}
+#About .content2 .pwriter h3{
+    font-size: 40px;
+    border-left: 5px solid var(--min-color);
+    padding-left: 10px;
+}
+#About .content2 .pwriter p{
+    line-height: 25px;
+    color: #c1c1c1;
+}
+#About .content2 .pwriter hr{
+    border-style: dashed;
+    border-color: #fff;
+}
+
+#About .content2 .pwriter .info{
+    display: flex;
+    flex-wrap: wrap;
+}
+#About .content2 .pwriter .info .col{
+    flex-basis: 50%;
+}
+#About .content2 .pwriter .info .col .item{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+#About .content2 .pimg2 .frame{
+    border: 2px solid var(--min-color);
+    width: 300px;
+    margin: auto;
+    border-radius: 20px;
+}
+#About .content2 .pimg2 .frame .photo{
+    position: relative;
+    transform: translate(15px,15px);
+    border-radius: 10px;
+    overflow: hidden;
+}
+#About .content2 .pimg2 .frame .layout{
+    background-color: rgba(0,0,0,.5);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 100%;
+     transition-duration: 1s;
+    transition-delay: .5s;
+   
+}
+
+#About .content2 .pimg2 .frame .photo:hover .layout{
+    top: 0px;
+   
+}
+
+#About .content2 .pimg2 .frame .photo img{
+display: block;
+width: 100%;
+height: 100%;  
+}
+#About .content2 .pimg2 .frame .layout ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+#About .content2 .pimg2 .frame .layout ul li:not(:last-child){
+    margin-right: 10px;
+}
+#About .content2 .pimg2 .frame .layout ul li {
+    transform: translateY(-50px);
+  
+    opacity: 0%;
+}
+#About .content2 .pimg2 .frame .photo:hover .layout ul li{
+
+    transform: translateY(0px);
+    opacity: 100%;
+      transition-duration: 1s;
+    transition-delay: 1s;
+}
+#About .content2 .pimg2 .frame  .photo:hover .layout ul li:nth-of-type(2){
+    transition-delay: 1.2s;
+}
+#About .content2 .pimg2 .frame  .photo:hover .layout ul li:nth-of-type(3){
+    transition-delay: 1.4s;
+}
+#About .content2 .pimg2 .frame .photo:hover .layout ul li:nth-of-type(4){
+    transition-delay: 1.6s;
+}
+#About .content2 .pimg2 .frame .layout ul li a{
+    display: flex;
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    border-radius: 100%;
+}
+#About .content2 .pwriter .bt button{
+    background-color: transparent;
+    border: 1px solid var(--min-color);
+    padding: 15px 20px;
+    color: var(--min-color);
+    border-radius: 8px;
+    transition-duration: 1s;
+    cursor: pointer;
+}
+#About .content2 .pwriter .bt button:hover{
+    background-color: #FF305B;
+    color: #fff;
+}
+
+#About .content2 .pwriter .bt button:first-child{
+    margin-right: 10px;
+}
+#Services .content2 
+{
+    display: flex;
+    flex-wrap: wrap;
+}
+#Services .content2 .card{
+    flex-basis: 25%;
+    text-align: center;
+}
+#Services .content2 .card .item{
+    border: 1px solid var(--min-color);
+    border-radius: 10px;
+    margin-inline: 10px;
+    padding: 15px 30px;
+    transition-duration: .5s;
+    transform: translateY(0px);
+}
+#Services .content2 .card .item:hover{
+    transform: translateY(-10px);
+    box-shadow:
+    rgba(255, 48, 91, 0.4) 0px 5px,
+    rgba(255, 48, 91, 0.3) 0px 10px,
+    rgba(255, 48, 91, 0.2) 0px 15px,
+    rgba(255, 48, 91, 0.1) 0px 20px,
+    rgba(255, 48, 91, 0.05) 0px 25px,
+    rgba(100,0,0,0.4) -5px 5px 40px
+
+}
+#Services .content2 .card .item i{
+    font-size: 25px;
+    color: var(--min-color);
+}
+#Services .content2 .card .item h4{
+    margin-block:10px ;
+}
+
+#portfolio .container{
+    width: 80%;
+    margin: auto;
+}
+#portfolio .content{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+#portfolio .content .card{
+    width: calc(100% / 3);
+
+}
+#portfolio .content .card .item {
+    position: relative;
+    margin: 10px;
+    overflow: hidden;
+    border-radius: 10px;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+#portfolio .content .card .item::before{
+    content: "";
+    display: block;
+    width: 0%;
+    height: 0%;
+    background-color: rgba(255, 48, 91, 0.5);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    transition-duration: 1s;
+    border-radius: 80%;
+}
+
+#portfolio .content .card .item:hover::before{
+    width: 100%;
+    height: 100%;
+    border-radius: 0%;
+
+}
+#portfolio .content .card .item h2,
+#portfolio .content .card .item a{
+    position: absolute;
+    
+
+}
+#portfolio .content .card .item h2{
+    top: 20px;
+    left: 100%;
+    background-color: var(--min-color);
+    color: #fff;
+    padding: 10px 0px;
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    
+
+}
+
+#portfolio .content .card .item:hover h2{
+    left: 0;
+    transition-delay: 1s;
+     transition-duration: 1s;
+}
+#portfolio .content .card .item a{
+    bottom: -50px;
+    left: 50%;
+    background-color: #fff;
+    color: var(--min-color);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    transform: translateX(-50%);
+
+}
+#portfolio .content .card .item:hover a{
+    bottom: 15px;
+    transition-delay: 1s;
+     transition-duration: 1s;
+}
+
+#portfolio img{
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#Blog .container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+#Blog .container .col {
+    flex-basis: calc(100%/3);
+}
+#Blog .container .col .head{
+    height: 200px;
+}
+#Blog .container .col iframe{
+    width: 100%;
+    height: 100%;
+}
+#Blog .container .col img{
+    height: 100%;
+    display: block;
+}
+#Blog .container .col .item{
+    border: 1px solid var(--min-color);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    margin: auto;
+}
+#Blog .container img{
+    width: 100%;
+}
+#Blog .container .col .item .body{
+    padding: 15px;
+}
+#Blog .container .col .item .body >*:not(:last-child){
+    margin-bottom: 10px;
+}
+
+#Blog .container .col .item .body button{
+     padding: 10px;
+     background-color: transparent;
+     border-radius: 10px;
+     border: 1px solid var(--min-color);
+     color: var(--min-color);
+     transition-duration: 0.5s;
+}
+#Blog .container .col .item .body i{
+    transition-duration: .5s;
+}
+
+#Blog .container .col .item .body  button:hover i
+{
+    margin-left: 5px;
+    color: white;
+}
+#Blog .container .col .item .body  button:hover{
+    background-color: var(--min-color);
+    color: #fff;
+}
+
+#Contact .container{
+    width: 80%;
+    margin: auto;
+}
+
+#Contact .container{
+    text-align: center;
+}
+
+#Contact .container{
+    text-align: center;
+}
+
+#Contact .container d .signup form div:first-child{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+}
+#Contact .container .signup form div:first-child{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+#Contact .container .signup form div:first-child input{
+    width: 400px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--min-color);
+    background-color: transparent;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    outline-width: 0px;
+    color: white;
+    
+    text-align: start;
+   
+}
+
+ #Contact .container .title{
+    margin-block: 30px;
+    color: white;
+ }
+#Contact .container  .signup form div:nth-of-type(2) input ,
+#Contact .container div textarea {
+ 
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid var(--min-color);
+    background-color: transparent;
+    margin-bottom: 10px;
+    outline-width: 0px;
+    color: white;
+   
+}
+
+#Contact .container form .bt{
+   
+    text-align: start;
+
+
+}  
+#Contact .container form .bt button{
+     padding: 10px 15px;
+    background-color:#151515;
+    color: var(--min-color);
+    border-radius: 10px;
+    border: 1px solid;
+}
+#Contact .container form{
+    margin: 0px 198px;
+    padding: 30px 0px;
+}
+
+
+ #Contact .container div textarea{
+    height: 172px;
+ }
+
+   footer{
+    background-color: #333333;
+    padding: 10px;
+    text-align: center;
+    color: white;
+   }

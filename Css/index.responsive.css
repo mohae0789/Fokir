@@ -1,0 +1,172 @@
+
+@media (max-width: 1300px) {
+    nav .container .logo{
+    width: 20%;
+   }
+   nav .container .links .bt-list{
+        display: block;
+        width: 50px;
+        height: 40px;
+        background-color: transparent;
+        border: 2px solid var(--min-color);
+        border-radius: 5px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+
+   }
+   nav .container .links .bt-list span{
+    display: block;
+    width: 60%;
+    height: 2px;
+    background-color: var(--min-color);
+
+   
+   }
+   
+   nav .container .links ul{
+    position: fixed;
+    top: 90px; 
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    width: 90%;
+    flex-direction: column;
+    text-align: center;
+    border-radius: 10px;
+    padding:0px;
+    height: 0px;
+    overflow: hidden;
+    transition-duration: 1s;
+   }
+   nav .container .links button:focus+ul {
+    height: 300px;
+    padding: 20px 10px;
+   }
+   nav .container .links ul li:not(:last-child){
+    margin-right: 0px;
+    margin-bottom: 25px;
+
+
+   }
+   
+   #About .content2{
+       flex-wrap: wrap;
+    }
+    #About .content2 .pimg2{
+        flex-basis: 100%;
+        margin-bottom: 50px;
+    }
+    #About .content2 .pimg2 .frame{
+     width: 280px;
+   }
+
+    #About .content2 .pwriter{
+        flex-basis: 100%;
+    }
+    #About .content2 .pwriter .info .col{
+        flex-basis: 100%;
+    }
+    #About .content2 .pwriter .info .col {
+        margin-bottom: 10px;
+    }
+
+#Services .content2 .card {
+    flex-basis: 280px;
+    margin: auto;
+}
+
+#Services .content2 .card:not(:last-child){
+    margin-bottom: 30px;
+}
+
+#portfolio .content .card {
+ flex-basis: 100%;
+}
+   
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+      /* header .content h4{
+        font-size: 25px;
+    }
+    header .content h1 {
+        font-size: 50px;
+    }
+    header .content p{
+        font-size: 20px;
+    } */
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+    nav .container .logo img {
+    width: 70%;
+}
+    #About .content2 .pwriter .info .col{
+        flex-basis: 50%;
+    }
+
+    #Services .content2 .card {
+    flex-basis: 50%;
+}
+#Services .content2 .card {
+    margin-bottom: 30px;
+}
+
+    #portfolio .content .card {
+        flex-basis: 50%;
+    }
+    #portfolio .content .card .item h2 {
+
+    padding: 5px 5px;
+    font-size: 15px;
+}
+
+#portfolio .content .card .item a {
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 10px;
+}
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+    nav .container .logo img {
+    width: 55px;
+}
+   #About .content2 .pimg2{
+        flex-basis: 50%;
+        margin-bottom: 50px;
+    } 
+    #About .content2 .pwriter{
+        flex-basis: 50%;
+    }
+
+#About .content2 .pimg2 .frame {
+    width: 230px;
+}
+#About .content2 .pwriter p {
+    font-size: 12px;
+}
+h5{
+    font-size: 12px;
+}
+
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+    #Services .content2 .card{
+        flex-basis: 25%;
+    }
+     #Services .content2 .card .item{
+
+        flex-basis: 25%;
+        padding-inline: 10px;
+    }
+    #Services .content2 .card .item p{
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}

@@ -1,0 +1,50 @@
+
+:root{
+    --min-color:rgb(255, 48, 91);
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: "Roboto", sans-serif;
+     
+}
+
+h1,h2,h3,h4,h5,h6{
+      font-family: "Exo 2", sans-serif;
+}
+section{
+    padding-block: 50px;
+    color: #fff;
+}
+
+.title{
+    text-align: center;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.title h2{
+    font-size: 35px;
+}
+.title .lines{
+    width: 100%;
+    margin: auto;
+    margin-top: 10px;
+    margin-bottom: 0px;
+}
+.title .lines span{
+    width: 40%;
+    height: 1px;
+    background-color: var(--min-color);
+    display: block;
+    margin: auto;
+}
+
+.title .lines span:nth-of-type(2){
+    margin-block: 5px;
+    width: 90%;
+}
